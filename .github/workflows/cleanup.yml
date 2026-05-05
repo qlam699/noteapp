@@ -1,0 +1,14 @@
+# Disabled until multi-user token store exists.
+# name: Cleanup expired notes
+# on:
+#   schedule:
+#     - cron: "0 * * * *"
+#   workflow_dispatch:
+# jobs:
+#   cleanup:
+#     runs-on: ubuntu-latest
+#     steps:
+#       - name: Hit cleanup endpoint
+#         run: |
+#           curl -fsS -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+#             "${{ secrets.APP_URL }}/api/cron/cleanup"
